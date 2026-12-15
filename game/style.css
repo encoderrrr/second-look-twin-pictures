@@ -1,0 +1,20 @@
+/* Second Look page shell: one centred canvas, nothing loaded. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #101623; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #182238;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
